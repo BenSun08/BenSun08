@@ -6,7 +6,7 @@ I build tools that make engineering work a little less painful. I spend a lot of
 
 你好，我是 Samuel，汽车行业工程师，也是 Codex 重度用户。喜欢折腾 AI 智能体、做一些能解决实际问题的工程工具，闲下来听金属、弹吉他。这里会记录我的项目、经验和踩过的坑。
 
-> 不是不要狠蹬蹬，而是要科學地蹬，有序地蹬
+> 不是不要狠狠蹬，而是要科學地蹬，有序地蹬
 
 ## Things I've built · 工程工具
 
